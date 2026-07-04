@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Anas Musa Ibrahim</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<canvas id="node-grid"></canvas>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand">Anas<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="wrap page-head reveal">
+  <p class="eyebrow">Contact</p>
+  <h1>Get In Touch</h1>
+  <p style="max-width:640px;">Have an opportunity, question, or feedback? Reach out below.</p>
+</header>
+
+<section class="section">
+  <div class="wrap contact-grid">
+    <div class="reveal">
+      <h2>Send a Message</h2>
+      <form id="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send Message</button>
+        <p id="form-status" style="margin-top:14px;font-family:var(--font-mono);font-size:.8rem;color:var(--text-mute);"></p>
+      </form>
+    </div>
+
+    <div class="reveal">
+      <h2>Direct Contact</h2>
+      <!-- TODO: Anas — add your email here when you have one you want listed, e.g.
+      <div class="contact-info-row"><span class="ci-label">EMAIL</span><a href="mailto:you@example.com" style="color:var(--cyan);">you@example.com</a></div>
+      -->
+      <div class="contact-info-row">
+        <span class="ci-label">PHONE</span>
+        <a href="tel:+2348061905143" style="color:var(--cyan);">0806 190 5143</a>
+      </div>
+      <div class="contact-info-row">
+        <span class="ci-label">LOCATION</span>
+        <span>Kano, Nigeria</span>
+      </div>
+      <div class="contact-info-row">
+        <span class="ci-label">SCHOOL</span>
+        <span>North West University, Kano — Faculty of Computing</span>
+      </div>
+      <!-- TODO: add social links, e.g.
+      <div class="contact-info-row"><span class="ci-label">GITHUB</span><a href="https://github.com/USERNAME">github.com/USERNAME</a></div>
+      <div class="contact-info-row"><span class="ci-label">LINKEDIN</span><a href="https://linkedin.com/in/USERNAME">linkedin.com/in/USERNAME</a></div>
+      -->
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <p class="muted" style="margin:0;font-family:var(--font-mono);font-size:.82rem;">© <span class="year"></span> Anas Musa Ibrahim</p>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="certificates.html">Certificate</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>

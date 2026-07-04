@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive To-Do List — Project — Anas Musa Ibrahim</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<canvas id="node-grid"></canvas>
+
+<nav class="nav">
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand">Anas<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="projects.html">Projects</a></li>
+      <li><a href="certificates.html">Certificates</a></li>
+      <li><a href="resume.html">Resume</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+  </div>
+</nav>
+
+<header class="wrap page-head reveal">
+  <p class="eyebrow">Project 02</p>
+  <h1>Interactive To-Do List</h1>
+  <p style="max-width:640px;">
+    <!-- TODO: 1-2 sentence description of what this project is and who it's for -->
+    A task manager built with vanilla JavaScript that lets users add, complete and delete
+    tasks, with data saved in the browser using localStorage.
+  </p>
+  <div class="project-meta">
+    <span class="tag">JavaScript</span>
+    <span class="tag">DOM Manipulation</span>
+    <span class="tag">localStorage</span>
+  </div>
+  <div class="hero-actions" style="margin-top:6px;">
+    <!-- TODO: replace # with your live demo URL -->
+    <a href="#" class="btn btn-primary">Live Demo →</a>
+    <!-- TODO: replace # with your GitHub repo URL -->
+    <a href="#" class="btn btn-ghost">View Code</a>
+  </div>
+</header>
+
+<section class="section">
+  <div class="wrap">
+    <div class="project-shot reveal">
+      <!-- TODO: replace this block with an <img src="assets/img/project-2.jpg"> screenshot of your actual project -->
+      Screenshot preview goes here — add assets/img/project-2.jpg
+    </div>
+
+    <div class="placeholder-note reveal">
+      ⚠ placeholder-content: replace this page's text and links with details of your real project.
+    </div>
+
+    <h2 class="reveal">What I Built</h2>
+    <p class="reveal">
+      <!-- TODO: describe the layout choices, sections included (hero, features, footer, etc.) -->
+      Users can type a task and press enter or click "Add" to create a new item, click a
+      checkbox to mark it complete, and click a delete icon to remove it — all without a
+      page reload.
+    </p>
+
+    <h2 class="reveal">Key Features</h2>
+    <ul class="reveal" style="color:var(--text-dim);line-height:1.9;">
+      <li><span class="step">01</span> Add, complete and delete tasks dynamically</li>
+      <li><span class="step">02</span> Tasks persist after page refresh using localStorage</li>
+      <li><span class="step">03</span> Responsive layout that works well on mobile</li>
+    </ul>
+
+    <h2 class="reveal">Challenges</h2>
+    <p class="reveal">
+      <!-- TODO: mention one real challenge you solved, e.g. a layout bug, breakpoint issue, etc. -->
+      Keeping the task list in sync between the DOM and localStorage after every add,
+      edit and delete action required careful state handling in plain JavaScript.
+    </p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <p class="muted" style="margin:0;font-family:var(--font-mono);font-size:.82rem;">© <span class="year"></span> Anas Musa Ibrahim</p>
+    <div class="footer-links">
+      <a href="projects.html">← All Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
